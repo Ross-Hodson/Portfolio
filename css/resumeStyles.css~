@@ -1,5 +1,5 @@
 :root {
-	--space-main-height: 85vh;
+	--space-main-height: 95vh;
 	--space-menu-height: 3vh;
 	--space-footer-height:1.4vh;
 	--space-footer-pics-height: 8vh;
@@ -41,41 +41,6 @@ body {
 }
 
 
-
-.Menu {
-	list-style-type: none;
-    margin: 0;
-    padding: 0;
-    overflow: hidden;
-    background-color: #000000;
-    display: flex;
-  	font-size: var(--space-menu-height);
-	
-  
-}
-
-ul li {
-	border-right: 1px solid #bbbcad;
-	border-bottom: 3px solid #bbbcad;
-}
-
-ul li a {
-  display: block;
-  color: #bbbcad;
-  text-align: center;
-  padding: 20px;
-  text-decoration: none;
-}
-
-ul li a:hover {
-  background-color: #222222;
-}
-
-ul li:last-child {
-	border-right: none;
-	border-bottom: 3px solid #bbbcad;
-}
-
 .Bio {
 	position: relative;
 	top: 300px;
@@ -91,21 +56,6 @@ ul li:last-child {
 
 }
 
-
-
-
-.Footer {
-	display: flex;
-	justify-content: space-between;
-	background-color: #bbbcad;
-  padding: 10px;
-  font-size: var(--space-footer-height);
-  text-align: center;
-  color: black;
-}
-
-.Footer div {
-}
 
 
 

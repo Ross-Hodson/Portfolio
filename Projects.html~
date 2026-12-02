@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Ross Hodson</title>
+	<link rel='stylesheet' type='text/css' href='./css/shared.css'>
+	<link rel='stylesheet' type='text/css' href='./css/projectsStyles.css'>
+	<script src="./js/shared.js" defer></script>
+</head>
+
+
+
+<body>
+
+	<div id="menu-placeholder"></div>
+	
+	<div class="Main">
+		<div> 
+			<a href="./projects/motocross.html"> 
+				<h5> Adaptive Motocross Seat </h5>
+				<img src="./images/picturebike.JPG" alt="Adaptive motocross bike seat" style="width:100%;">
+			</a>
+	   </div>
+		<div> 
+			<a href="./projects/stove.html"> 
+				<h5> Sustainable Stove Material Selection </h5>
+				<img src="./images/material.png" alt="Graph of materials, young's modulus vs density" style="width:100%;">
+			</a>
+		</div>
+		<div> 
+			
+			<a href="./projects/lca.html"> 
+				<h5> Glass Vs Plastic Life Cycle Analysis </h5>
+				<img src="./images/bottles.jpg" alt="Plastic and Glass bottles next to each other" style="width:100%;">
+			</a>
+		</div>
+		<div> 
+			<a href="./projects/wing.html"> 
+				<h5> Wing Mechanism Lift Improvement </h5>
+				<video controls autoplay loop muted style:="width:100%;">
+				<source src="./images/mechanism.mp4" alt="Wing mechanism swinging" type="video/mp4">
+				</video>
+			</a>
+		</div>
+		<div> 
+			<a href="./projects/vibration.html"> 
+				<h5> Two DOF Vibration Damper </h5>
+				<img src="./images/vibration.jpg" alt="3D printed motor and spring assembly" style="width:100%;">
+			</a>
+		</div>
+		<div> 
+			<a href="./Projects/drone.html"> 
+				<h5> Crazyflie Drone Swarm </h5>
+				<img src="./images/drones.png" alt="Drone paths converging in center" style="width:100%;">
+			</a>
+		</div>
+		
+
+	
+		
+	</div>
+	
+	<div id="footer-placeholder"></div>
+
+</body>
+</html>

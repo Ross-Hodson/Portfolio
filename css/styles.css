@@ -17,7 +17,7 @@ body {
 
 .Main {
 	display: grid;
-	grid-template-columns: auto auto auto;
+	grid-template-columns: 15vw 30vw 30vw;
 	background-image: url('../images/headshot2.jpg');
    background-repeat: no-repeat;
    background-size: cover;
@@ -37,44 +37,12 @@ body {
 
 
 
-.Menu {
-	list-style-type: none;
-    margin: 0;
-    padding: 0;
-    overflow: hidden;
-    background-color: #000000;
-    display: flex;
-  	font-size: var(--space-menu-height);
-	
-  
-}
 
-ul li {
-	border-right: 1px solid #bbbcad;
-	border-bottom: 3px solid #bbbcad;
-}
-
-ul li a {
-  display: block;
-  color: #bbbcad;
-  text-align: center;
-  padding: 20px;
-  text-decoration: none;
-}
-
-ul li a:hover {
-  background-color: #222222;
-}
-
-ul li:last-child {
-	border-right: none;
-		border-bottom: 3px solid #bbbcad;
-}
 
 .Bio {
 	position: relative;
 	top: 12vh;
-	left: 4vh;
+	left: 2vh;
 	border: 3px solid #000000;
 	background-color: #bbbcad;
 	padding: 20px;
@@ -85,9 +53,7 @@ ul li:last-child {
 	opacity: 0.75;
 	box-sizing: border-box;
 
-	display: block;
-	align-items: center;
-	justify-content: center;
+	
 	
 }
 
@@ -98,19 +64,6 @@ ul li:last-child {
 	margin: 0;
 }
 
-
-.Footer {
-	display: flex;
-	justify-content: space-between;
-	background-color: #bbbcad;
-  padding: 10px;
-  font-size: var(--space-footer-height);
-  text-align: center;
-  color: black;
-}
-
-.Footer div {
-}
 
 
 

@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Ross Hodson</title>
+	<link rel='stylesheet' type='text/css' href='../css/shared.css'>
+	<link rel='stylesheet' type='text/css' href='../css/wingStyles.css'>
+	<script src="../js/shared.js" defer></script>
+</head>
+
+
+
+<body>
+
+	<div class="Page">
+
+	<div id="menu-placeholder"></div>
+	
+	<div class="Main">
+		<h1>
+			Accessible Motocross Through Design
+		</h1>
+		<h3>Overview</h3>
+		<p>
+		In this design project, I assisted in the design of a first generation adaptive
+		 dirt bike seat to enable paralyzed motocross riders to participate in their
+		  sport again. Through the use of engineering principles, simulations, and testing,
+		   we built a ground-up platform that allowed riders to move more easily and safely.
+		</p>	
+		<h3> Client </h3>
+		<p>
+		Motodemption is a nonprofit who’s mission is to design technologies that allow 
+		paralyzed motocross riders to get back on their bikes. Before approaching our 
+		team of engineers at the Colorado School of Mines, they were designing and 
+		building all of their adaptive modifications in their garage with no calculations 
+		or known safety factors. As a nonprofit, they had limited resources and needed a 
+		general solution that would fit all of the bikes in their fleet, designed and 
+		built for under $1500.
+		</p>
+		<h3>Impact</h3>
+		<div style="display:grid; grid-template-columns: repeat(2, minmax(0, 0.5fr));  align-items: center;">
+			<div>
+				<p>
+				While their current generation of bikes allowed riders to control the bikes 
+				with just their arms, they still struggled with body positioning while 
+				riding. Motocross is a dynamic sport, where most riders are standing on the 
+				pegs of their bikes to cushion the impact of their jumps, and leaning side 
+				to side for balance. Since the adaptive riders are unable to control their 
+				core and their legs, they needed a seat that could safely do that for them.
+				<br><br>
+				When rides lose their ability to ride, they lose a sense of autonomy and a 
+				large source of joy from their lives. Bringing engineering into this project 
+				allowed for more people to get back to one of their favorite hobbies that 
+				they thought they would never do again.
+				</p>
+			</div>
+			<div>
+				<img src="../images/dirtbike.png" alt="Person mid dirt-bike jump, arrows showing required rotation by body"  width="75%" style="padding:3vw; max-width:30vw;">
+			</div>
+		</div>
+		<h3>Solution</h3>
+		<div style="display:grid; grid-template-columns: repeat(2, minmax(0, 0.5fr));  align-items: center;">
+		<div>		
+		<p>
+		To start, we interviewed the client and researched motocross to form a set of 
+		strict engineering requirements from the initial list of client wants. 
+		Requirements like leaning side to side turned into a 30 degree tilt either 
+		direction, and sustaining the impact of a 50 ft jump turned into a maximum 
+		impact loading for Factor of Safety calculations.
+		<br><br>
+		Weeks were spent researching, brainstorming, and mocking up potential solutions, and a
+ 		system was eventually chosen. The main operation of the seat would function from a 
+		 ball and socket joint at the front, allowing the seat to rotate in all directions. 
+		 In the back, a semi truck airbag met the requirements for compliance under extreme 
+		 loads and provided suspension for the rider. After a rough CAD model, we split the 
+		 project into 5 subsystems that would interface together into the seat; bike-seat 
+		 interface, rotation, suspension, seat frame and seat cushion.
+		</p>		
+		</div>
+		<div>
+			<img src="../images/seatcad.png" alt="Rough cad model of the seat system"  width="75%" style="padding:3vw; max-width:30vw;">
+		</div>
+		
+		</div>
+		<p>
+		The subsystem I designed was the seat frame. The frame connected the airbag in 
+		the back to the ball and socket in the front, while maintaining an air gap below 
+		so the seat could move over bumps and rotate. Having to support up to a 300 lb 
+		rider and span a large distance, this subsystem would take the highest loading 
+		in the system. Another requirement was that this had to be easily fabricated 
+		in-house by the client’s team using only the tools they already owned. Design 
+		for manufacturing was a must.
+		</p>		
+		
+		<div style="display:grid; grid-template-columns: repeat(2, minmax(0, 0.5fr));  align-items: center;">
+			<div>
+			Trade offs had to be made between material performance, cost and ease of 
+			fabrication. Aluminum, steel, composites, all at different thicknesses and 
+			alloy strengths were compared against each other in a graphical optimization 
+			study.
+			<br><br>
+			Once the material was chosen, I built several prototypes out of the final 
+			material, and they were tested in their interfacing with other subsystems, 
+			performance during the test ride, comfort and various other factors.  
+			</div>		
+			
+			<div>
+				<img src="../images/seatfos.jpg" alt="Graphical optimization of factor of safety with differing tube geometries"  width="75%" style="padding:3vw; max-width:30vw;">
+			</div>
+		
+		</div>
+		
+		<p>
+		The final frame design was calculated to be 3 times stronger than required, and 
+		the total material for prototyping all subsystems, including the final delivered 
+		product, cost only $800 of the $1500 budget. 
+		</p>
+		
+		<img src="../images/bikeframe.jpg" alt="Seat prototype on dirt bike with frame highlighted"  width="75%" style="padding:3vw; max-width:60vw;" class="center">		
+		
+		<h3>Outcomes</h3>		
+		
+		<p>
+		This project was especially meaningful to me because it allowed me to apply my 
+		engineering knowledge to a problem, and then see the result; a smile on people’s 
+		faces and a genuine change in their lives. Not only that, but helping to verify 
+		the safety of the product in a context that has such a high rate of injury was 
+		a great opportunity. In the future I want to continue to apply my experience to 
+		problems that can make a real difference in people’s lives.
+		</p>		
+		
+		<img src="../images/GroupPhoto.png" alt="Photo of final prototype on bike with entire design team" width="100%">	
+		
+	</div>
+	
+	<div id="footer-placeholder"></div>
+	
+	</div>
+
+</body>
+</html>

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Ross Hodson</title>
+	<link rel='stylesheet' type='text/css' href='./css/styles.css'>
+	<script src="./js/fitbio.js" defer></script>
+	<script src="./js/shared.js" defer></script>
+</head>
+
+
+
+<body>
+
+	<div id="menu-placeholder"></div>
+	
+	<div class="Main">
+	
+		<div class="Bio">
+			<p>
+			We only get one Earth. That’s why I want to use my skills as a graduate student
+			 in Mechanical Engineering Design to develop sustainable technologies that can
+			  help solve the biggest problems facing our shared planet.
+			  <br><br>
+			  My goal is to become a Design Engineer creating unique solutions, starting
+			   from idea all the way to real-world manufactured parts. With my background 
+			   in manufacturing, life cycle engineering, computer science and sustainability
+			    analysis, I strive to design robust systems for the future.
+			    <br><br>
+			    As a DIY enthusiast and car guy I've seen my fair share of broken products
+			    that were never designed to be repaired, let alone to last on their own. As
+			    a sustainably oriented designer, Design for Repair and Life Cycle Thinking
+			    are always at the front of my mind. 
+				<br><br>
+				I hope this website can be a window into what I do, feel free to look around.
+				And if you have an idea you'd like to be a reality, don't hesitate to reach out! 			    
+			    
+			</p>		
+		</div>
+	</div>
+	
+	<div id="footer-placeholder"></div>
+
+</body>
+</html>

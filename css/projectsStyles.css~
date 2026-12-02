@@ -1,0 +1,151 @@
+:root {
+	--space-main-height: 85vh;
+	--space-menu-height: 3vh;
+	--space-footer-height:1.4vh;
+	--space-footer-pics-height: 8vh;
+	--space-project-size: 10vh;
+
+}
+
+
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #000000;
+
+}
+
+.Main {
+	display: grid;
+	grid-template-columns: repeat(3, minmax(0, 1fr));
+	grid-template-rows: repeat(2,minmax(0,1fr));
+	gap: 4vw;
+	padding: 3vw;
+	background-image: url('../images/mountains.jpg');
+   background-repeat: no-repeat;
+   background-size: cover;
+	background-position: center;   
+	box-sizing: border-box;
+   
+   height: var(--space-main-height);
+   width: 100%;
+}
+
+.Main div {
+ background-color: #b8ccde;
+  border: 1px solid black;
+  font-size: 30px;
+  text-align: center;
+  opacity: 0.9;
+  
+  box-sizing: border-box;
+	min-width: 0;
+	max-height: 30vh;
+	min-height: 0;
+	overflow: hidden;
+	padding: 4px;
+
+	display: flex;
+	flex-direction:column;
+	align-items: center;
+	justify-content: center;
+	border-radius: 25px;
+}
+
+.Main img,
+.Main video {
+    width: 100%;
+    height: clamp(100px, 15vh, 250px);)
+    object-fit: cover;
+    display: block;
+}
+
+.Main h5 {
+	font-size: clamp(14px, 2.5vw, 48px);)
+}
+
+@media (max-width: 800px) {
+    .Main {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        grid-template-rows: auto;
+        grid-auto-rows: 300px;
+        height: auto;
+        min-height: 85vh;
+    }
+}
+
+
+
+.Menu {
+	list-style-type: none;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-color: #000000;
+    display: flex;
+  	font-size: var(--space-menu-height);
+	
+  
+}
+
+ul li {
+	border-right: 1px solid #bbbcad;
+	border-bottom: 3px solid #bbbcad;
+}
+
+ul li a {
+  display: block;
+  color: #bbbcad;
+  text-align: center;
+  padding: 20px;
+  text-decoration: none;
+}
+
+ul li a:hover {
+  background-color: #222222;
+}
+
+ul li:last-child {
+	border-right: none;
+	border-bottom: 3px solid #bbbcad;
+}
+
+.Bio {
+	position: relative;
+	top: 300px;
+	left: 80px;
+	border: 3px solid #000000;
+	background-color: #bbbcad;
+	padding: 20px;
+	font-size: 48px;
+	color: black;
+	height: 800px;
+	border-radius: 25px;
+	opacity: 0.75;
+
+}
+
+video {
+	display: block;
+	width: 100%;
+	max-width: 100%;
+	height: auto;
+}
+
+
+.Footer {
+	display: flex;
+	justify-content: space-between;
+	background-color: #bbbcad;
+  padding: 10px;
+  font-size: var(--space-footer-height);
+  text-align: center;
+  color: black;
+}
+
+.Footer div {
+}
+
+
+

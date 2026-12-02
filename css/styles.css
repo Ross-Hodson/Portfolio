@@ -18,7 +18,7 @@ body {
 .Main {
 	display: grid;
 	grid-template-columns: auto auto auto;
-	background-image: url('../images/rossWithCamera.jpg');
+	background-image: url('../images/headshot2.jpg');
    background-repeat: no-repeat;
    background-size: cover;
 	background-position: center;   
@@ -73,13 +73,13 @@ ul li:last-child {
 
 .Bio {
 	position: relative;
-	top: 15vh;
-	left: 8vh;
+	top: 12vh;
+	left: 4vh;
 	border: 3px solid #000000;
 	background-color: #bbbcad;
 	padding: 20px;
 	color: black;
-	height: 40vh;
+	height: 60vh;
 	width: 40vw;
 	border-radius: 25px;
 	opacity: 0.75;

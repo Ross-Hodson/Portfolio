@@ -38,5 +38,5 @@ function fitbio() {
     console.log("Final font size:", best);
 }
 
-window.addEventListener("load", fitbio);
+window.addEventListener("pageshow", fitbio);
 window.addEventListener("resize", fitbio);

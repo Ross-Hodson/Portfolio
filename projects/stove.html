@@ -13,15 +13,125 @@
 
 <body>
 
+	
+	
+	<div class="Page">
+	
 	<div id="menu-placeholder"></div>
 	
-	<div class="Main">
-		<h1>
-			Still working on writing this one up!
-		</h1>
+		<div class="ProjectMain">
+			<h1>Sustainable Material Selection for Camping Stove</h1>
+			
+			
+			<h2>Overview</h2>
+			<div class="Split">
+				<div>
+				<p>Camping stove systems in configurations similar to those in Fig. 1 are 
+				popular within the outdoor community because they are lightweight, 
+				robustly functional, and low cost. However, many of these stove systems 
+				are built using materials that have a large environmental impact. The
+				typical consumer of these stoves is interested in the sustainability of the
+				products that they use, and the impact that they personally leave
+				on the environment they spend their time enjoying. 
+				</p>				
+				</div>
+				<div>
+					<figure>
+					<img src="/Portfolio/images/stoves1.png" alt="Backpacking stove consisting of fuel cannister, valve and pot holder"
+					style="width:30vw" class="center">
+					<figcaption style="text-align:center">Figure 1. Common setup for camping stove systems</figcaption>
+					</figure>
+				</div>				
+							
+			</div>
+				<p>
+				The goal of this project was to select the best material for a 
+				a stove burner that can withstand the loads of cooking, rough outdoor use,
+				a wide range of operating temperatures and the gas flowing through it. At the
+				same time, the design would consider low mass, low cost, low C02 emissions,
+				low embedded energy in production, and end-of-life recycling.				
+				</p>  
+			  
+			  
+			<h2>Impact</h2>
+			<p>
+			The environmental impact of stove systems is split between their use (burning gas
+			to heat), and their raw materials & manufacturing, which can be the largest portion
+			. Selecting a sustainable material from the start of design can significantly
+			reduce the environmental impact of the product, and have a significant impact on the
+			planet during large scale production.		
+			</p>
+			<h2>Solution</h2>
+			<p>
+			Selecting the material for all of the design objectives at once proved a difficult
+			problem. Materials that make the burner stiff and robust were not necessarily materials
+			that are low C02, or lightweight. So, I started by modeling the system using
+			a first-principles approach of equations to compare materials against each other
+			later.			
+			</p>
+			<figure>
+			<img src="/Portfolio/images/stoveEquations.png" alt="Set of objective functions" style="width: 80vw"
+			class="center">
+			<figcaption style="text-align: center">Figure 2, Set of Objective Functions for comparison</figcaption>			
+			</figure>
+			<p>
+			These equations then allowed for comparison of every material in the database
+			I was using to create a shortlist of candidate materials. I then compared
+			this shortlist using trade-off analysis to choose the best possible material.
+			</p>			
+			<figure>
+			<img src="/Portfolio/images/material.png" alt="Set of objective functions" style="width: 60vw"
+			class="center">
+			<figcaption style="text-align: center">Figure 3, Comparison of strength vs weight</figcaption>			
+			</figure>
+			<figure>
+			<img src="/Portfolio/images/stoveGraph2.png" alt="Set of objective functions" style="width: 60vw"
+			class="center">
+			<figcaption style="text-align: center">Figure 4, Trade-Off between weight and C02 emissions</figcaption>			
+			</figure>
+			
+			<p>
+			After comparing every material for the multiple objectives, the final material
+			selected was AISI 201 Stainless Steel. Stainless had the lowest dollar cost, is 
+			recyclable, had low C02 and embedded energy impact, but interestingly did 
+			not have the lowest mass. 			
+			</p>			
+			
+			<h2> Difficulties </h2>		
+			<p>
+			Comparing materials across multiple objectives and factoring in trade-offs was
+			the toughest part of this project. There are easy to stick to rules for most
+			engineering design problems; will this part fail? Is this part manufacturable? But
+			this project highlighted more real world issues. How do you manage trade-offs
+			in design, and how can you justify decisions in the process?			
+			</p>			
+				
+			<h2>Outcomes</h2>
+			
+			<p>
+			Many of these stoves are already made of stainless steel. So perhaps this project
+			wasn't an important design exercise. Many of these stoves are likely designed
+			entirely to reduce cost and mass, and this showed how important things like
+			C02 and Embedded Energy can be in a product. Popular materials like titanium
+			may be shiny, but were very unsustainable. 			
+			</p>			
+			<p>
+			This project helped me develop skills that are important to my career development
+			goals. It highlighted the importance of making trade-offs and design decisions
+			when multiple options could work. I also learned a lot about sustainable material
+			selection, which is an important part of sustainable design overall.			
+			</p>
+			
+			<h2>Full Technical Report</h2>
+		</div>
+	
+	
+		<embed src="/Portfolio/images/Materials Selection Final Report.pdf" width="75%" height="800px"class="center">
+	
+		<div id="footer-placeholder"></div>
+	
 	</div>
 	
-	<div id="footer-placeholder"></div>
 
 </body>
 </html>

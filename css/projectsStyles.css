@@ -12,64 +12,80 @@
 body {
   margin: 0;
   padding: 0;
-  background-color: #000000;
+  background-color: white;
 
 }
 
 .Main {
+	isolation: isolate;
+	position: relative;
+	z-index: 2;
 	display: grid;
 	grid-template-columns: repeat(3, minmax(0, 1fr));
 	grid-template-rows: repeat(2,minmax(0,1fr));
 	gap: 4vw;
-	padding: 3vw;
+	height: var(--space-main-height);
+   width: 100%;
+   box-sizing:border-box;
+   padding: 25px;
+}
+
+.Main::before {
+	content: "";
+	position: absolute;
 	background-image: url('../images/mountains.jpg');
    background-repeat: no-repeat;
    background-size: cover;
 	background-position: center;   
 	box-sizing: border-box;
+   inset: 0;
    
-   height: var(--space-main-height);
-   width: 100%;
+   z-index: -1;
+   opacity: 0.4;
 }
+
+
 
 .Main div {
  background-color: #b8ccde;
   border: 1px solid black;
   font-size: 30px;
   text-align: center;
-  opacity: 0.9;
-  
+
   box-sizing: border-box;
 	min-width: 0;
-	max-height: 30vh;
-	min-height: 0;
+	height: auto;
 	overflow: hidden;
-	padding: 4px;
-
+	padding: 5px;
+	column-gap: 5vw;
 	display: flex;
 	flex-direction:column;
 	align-items: center;
-	justify-content: center;
+	justify-content: space-around;
 	border-radius: 25px;
 }
 
 .Main img,
 .Main video {
-    width: 100%;
-    max-width: 500px;
-    align-content: center;
-    height: clamp(100px, 15vh, 250px);)
-    object-fit: cover;
     display: block;
+    width: auto;
+    height: auto;
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
 }
 
 .Main h5 {
 	font-size: clamp(14px, 2.5vw, 24px);)
+	margin: 0;
+	padding: 0;
+	flex-shrink: 0;
+	line-height: 1;
 }
 
 @media (max-width: 800px) {
     .Main {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
+        grid-template-columns: auto;
         grid-template-rows: auto;
         grid-auto-rows: 300px;
         height: auto;
@@ -77,11 +93,20 @@ body {
     }
 }
 
+.Main a {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    width: 100%;
+    height: 100%;
+    text-decoration: none;
+}
+
 
 video {
 	display: block;
-	width: 100%;
-	max-width: 100%;
+	max-width: 200%;
 	height: auto;
 }
 

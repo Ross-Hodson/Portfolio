@@ -13,13 +13,106 @@
 
 <body>
 
+	
+	
+	<div class="Page">
+	
 	<div id="menu-placeholder"></div>
 	
-	<div class="Main">
-		
+		<div class="ProjectMain">
+			<h1>2 Degree of Freedom Vibration Damper</h1>
+			
+			<h2>Overview</h2>
+			<div class="Split">
+			<div>
+			When exposed to vibrations, everything has what's called a "natural frequency". When
+			the vibration affecting the system is at the same frequency as the natural
+			frequency of the system, the vibrations get much much worse. So, one way to 
+			lessen the impact of a particular input vibration is to change the natural
+			frequency of the system.
+			<br><br>
+			This project was a demonstration of that principle using a motor controlled by
+			an Arduino, a few 3D printed parts, and a lot of math.
+			</div>
+			<video controls autoplay loop muted style="width:30vw; max-width:300px;" class="center">
+				<source src="/Portfolio/images/mediahandler.mp4" alt="3D Printed system vibrating" type="video/mp4"
+				>
+				</video>
+			<div>
+			
+			</div>			
+			
+			</div>
+			<h2>Impact</h2>
+			<p>
+			Many mechanical systems experience vibration that can hinder performance. Adding
+			vibrational damping can be done by simply adding a second mass to the system, which 
+			is a cheap and effective way to resolve this issue. Using my skills in computer
+			science, 3D printing, and physics, my team and I were able to demonstrate the
+			principle in a simple way, which could be applied to any larger 1 degree of freedom
+			system; from buildings to bridges to power transmission lines. 
+			</p>
+
+			<h2>Solution</h2>
+			<p>
+			We started with a 1 Degree of Freedom System (one spring attached), that was being
+			excited by an off balance motor. We then ramped through varying frequencies with
+			the Arduino to find the natural frequency of the system. We input the data into
+			a fast Fourier transform algorithm, and found that was around 30 rad/sec.
+			
+			<br><br>
+			
+			<div class="Split">
+			<div>
+			<p>
+			Once we had that information, and knew the masses of the system we had built, we
+			were able to calculate a second mass that could hang below (bottom black box) that
+			would change the natural frequencies of the system, effectively canceling out the
+			vibrations from the motor.			
+			</p>			
+			</div>
+			<div>
+				<img src="/Portfolio/images/vibrationFBD.png" alt="Diagram of 2DOF system"
+				style="width:30vw; max-width:300px;" class="center">
+			</div>
+			</div>
+			
+			<div>
+			<img src="/Portfolio/images/vibrationResult.png" alt="Diagram of 2DOF system"
+				style="width:60vw; max-width:700px;" class="center">
+			</div>
+			
+						
+			<p>
+			As shown above, the original peaks, shown in blue, of the system were changed to
+			the 2 peaks, shown in orange. This means that when the system was excited at
+			the original worst motor frequency, almost nothing happened! The vibrations were
+			effectively dampened by just adding another mass to the bottom, no fancy electronics
+			necessary.			
+			</p>		
+						
+			<h2> Difficulties </h2>		
+			<p>
+			Of course, modeling the system never has a perfect prediction of what will happen in
+			reality. We had difficulties using the accelerometers as there was a lot of
+			noise, and the added weight of all of the measuring electronics affected the
+			system performance. But the added difficulty of bringing into the real world
+			was worth it to see the results!	
+			</p>
+			<h2>Outcomes</h2>
+			<p>
+			This project strengthened my skills in vibrational problems, but also in 
+			problem solving with simple solutions, experimental data collection and prototyping.
+			It was a great chance to combine my skills in computer science and CAD to
+			create one complex system.			
+			</p>
+			
+		</div>
+	
+		<div id="footer-placeholder"></div>
+	
 	</div>
 	
-	<div id="footer-placeholder"></div>
 
 </body>
 </html>
